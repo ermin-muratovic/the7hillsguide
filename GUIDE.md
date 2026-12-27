@@ -437,7 +437,7 @@ Eine der berühmtesten Bierbars der Welt. Lissaboner Filiale: Calçada Nova de S
 
 The full interactive map with all stops, routes, EN/DE toggle and Google Maps links:
 
-**🔗 [ermin-muratovic.github.io/7hills](https://ermin-muratovic.github.io/7hills)**
+**🔗 [ermin-muratovic.github.io/the7hillsguide](https://ermin-muratovic.github.io/the7hillsguide)**
 
 ---
 

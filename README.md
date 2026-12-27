@@ -2,7 +2,7 @@
 
 Interactive bilingual tour map for Lisbon city tours by tuk tuk.
 
-**Live map:** https://ermin-muratovic.github.io/7hills
+**Live map:** https://ermin-muratovic.github.io/the7hillsguide
 
 ## Features
 - 25+ stops with short & expandable full stories
